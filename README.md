@@ -4,9 +4,6 @@ A minimal, ledger-inspired to-do list built with React. Tasks are written into a
 
 **[Live Demo](#)** *(https://sirasanishivakiranreddy.github.io/task-ledger/)*
 
-![Ledger app screenshot](#) *(<img width="1300" height="736" alt="image" src="https://github.com/user-attachments/assets/4da372f7-8b97-4764-976b-96fd5159189b" />
-)*
-
 ## Features
 
 - Add, complete, and delete tasks
